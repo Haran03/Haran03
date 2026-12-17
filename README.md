@@ -1,50 +1,106 @@
+<div align="center">
 
-- 👋 Hi, I’m @🅷🅰🆁🅰🅽
-- 👀 I’m interested in Web Development![icons8-web-24](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/306ac858-d8a3-4f0f-9f62-2aed59b1d24f)
-- 👨‍💻 I'm currently Working as a Software Engineer
-- 🌱 I’m currently learning React Native
-- 📫 How to reach me "harangr0313@gmail.com" &  (![icons8-whatsapp-16](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/3309b025-3a6e-49d7-996b-875c868778a4)+91 9003249275)
+<img src="assets/profile-banner.png" alt="Haran's GitHub profile banner" width="100%" />
 
-  
+# Hi, I'm Haran 👋
 
-"𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐈 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐰𝐨𝐫𝐤𝐞𝐝 and working 👨‍💻"
+### Software Engineer · Full-Stack Developer
 
-✩✩▁𝐖𝐞𝐛 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬▁✩✩
-                 
-![icons8-html-logo-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/407dc889-b825-4e3d-b28d-9e602709af4a)
-![icons8-css-logo-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/aeb473a1-b487-47d4-b6a5-9ecb668bacd3)
-![icons8-javascript-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/d12e6da8-a08b-4340-a459-f659b6558540)
-![icons8-bootstrap-logo-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/c2e6562c-80b0-4961-aa37-a0c5da7ccb18)
-![icons8-react-native-48 (1)](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/760cea77-a92b-4e81-83b3-9928284c3aee)
-![icons8-nextjs-48 (3)](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/1ec2166d-edfc-48f8-8da1-3dee88a1cb7c)
-![icons8-vuejs-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/e905c4ac-f412-45a2-9d72-e7b7e401ded5)
+Building scalable web applications, e-commerce experiences, and practical digital products.
 
+[![GitHub](https://img.shields.io/badge/GitHub-Haran03-181717?style=for-the-badge&logo=github)](https://github.com/Haran03)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haranportfolio.in)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harangr0313@gmail.com)
 
+📍 Chennai, India
 
-✩✩▁𝐀𝐏𝐈 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠y▁✩✩
+</div>
 
-![icons8-graphql-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/005e8fa3-ffc5-4e93-a421-67acf21c2beb)
-![icons8-rest-api-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/2d5a3991-d1e1-4238-8be1-a636914cf3fa)
+---
 
+## 👨‍💻 About Me
 
+- 💼 Software Engineer working on full-stack web applications.
+- 🛒 Building and improving e-commerce features, checkout experiences, payment integrations, and admin tools.
+- ⚙️ Interested in backend engineering, API development, database optimization, and application performance.
+- 📱 Currently learning **React Native** and mobile application development.
+- 🤝 Enjoy collaborating with teams and turning ideas into reliable, user-friendly products.
 
-✩✩▁𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬▁✩✩
+## 🧑‍💻 Skills & Technologies
 
-![icons8-my-sql-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/e8316b7d-194a-4f70-9275-c20ecb532ca5)
-![icons8-mysql-logo-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/0cb6ba24-8a47-4c0e-a0cf-9cf3bdf052d8)
-![icons8-firebase](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/12e7f53b-f9aa-4b05-aacd-f6677352b3bd)
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, Bootstrap and Tailwind CSS" />
+</p>
 
+### Backend Development & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,graphql" alt="Node.js, Express, Python and GraphQL" />
+</p>
 
+- REST API development and third-party API integrations
 
-✩✩▁𝐃𝐞𝐯𝐨𝐩𝐬▁✩✩
+### Databases & Cloud Services
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,redis" alt="MongoDB, MySQL, Firebase and Redis" />
+</p>
 
-![icons8-kubernetes-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/3228b2d9-252e-4eab-8f92-78d538d93947)
-![icons8-docker-a-set-of-coupled-software-as-a-service-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/bf50ae20-f14c-471d-ac01-4fbbb042cf7f)
+### DevOps & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,figma,vscode" alt="Docker, Kubernetes, Git, GitHub, Postman, Figma and VS Code" />
+</p>
 
+### AI-Assisted Coding
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Cursor-222222?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+</p>
 
-✩✩▁𝐎𝐒▁✩✩
+Using AI coding assistants for code exploration, debugging, problem-solving, refactoring, and improving development workflows.
 
-![icons8-windows-11-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/d4b3d546-912a-4da9-a544-d0876c1bf139)
-![icons8-linux-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/431b59f2-f70d-4c94-90ec-c4d6fa4f6be6)
-![icons8-apple-48](https://github.com/harikrishnabaskaran/harikrishnabaskaran/assets/136921665/e80a9c81-020b-4200-a3f3-683a3b16f9d8)
+## 🚀 Areas of Work
 
+- **E-commerce development:** product discovery, cart and checkout flows, payment integrations, order workflows, and admin dashboards.
+- **Full-stack engineering:** responsive Next.js and React interfaces connected to backend services.
+- **Backend & integrations:** Node.js services, REST and GraphQL APIs, and external platform integrations.
+- **Database optimization:** MongoDB aggregation, indexing, query optimization, and Redis caching.
+- **Deployment & support:** Docker workflows, troubleshooting, and production application support.
+
+## 🌟 Featured Projects
+
+### Shop The World
+A full-stack e-commerce platform. Contributing to frontend development, backend integrations, checkout and payment workflows, database performance, caching, and operational features.
+
+### Satring — CRM & Inventory
+A business-management application focused on CRM and inventory workflows, with a modern web frontend and backend API.
+
+### Developer Portfolio
+A personal portfolio showcasing development experience, skills, and selected work.
+
+## 📈 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Haran03&show_icons=true&theme=tokyonight&hide_border=true" alt="Haran's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haran03&layout=compact&theme=tokyonight&hide_border=true" alt="Haran's most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Haran03&theme=tokyonight&hide_border=true" alt="Haran's GitHub contribution streak" />
+
+</div>
+
+## 📫 Let's Connect
+
+- **Email:** [harangr0313@gmail.com](mailto:harangr0313@gmail.com)
+- **Portfolio:** [haranportfolio.in](https://haranportfolio.in)
+- **GitHub:** [github.com/Haran03](https://github.com/Haran03)
+
+---
+
+<div align="center">
+
+**Always learning. Always building. Always shipping.**
+
+⭐ Thanks for visiting my profile!
+
+</div>
