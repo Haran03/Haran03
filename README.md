@@ -1,106 +1,204 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Haran's GitHub profile banner" width="100%" />
+# Hi, I'm <span style="color:#4f9cf9;">HARAN G R</span>
 
-# Hi, I'm Haran 👋
+### Software Engineer · Full Stack Developer
 
-### Software Engineer · Full-Stack Developer
-
-Building scalable web applications, e-commerce experiences, and practical digital products.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Haran03-181717?style=for-the-badge&logo=github)](https://github.com/Haran03)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haranportfolio.in)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harangr0313@gmail.com)
-
-📍 Chennai, India
+📍 Chennai, India &nbsp; | &nbsp; 🚀 Building scalable, fast and reliable digital products
 
 </div>
 
 ---
+
+<table>
+<tr>
+<td width="68%" valign="top">
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer working on full-stack web applications.
-- 🛒 Building and improving e-commerce features, checkout experiences, payment integrations, and admin tools.
-- ⚙️ Interested in backend engineering, API development, database optimization, and application performance.
-- 📱 Currently learning **React Native** and mobile application development.
-- 🤝 Enjoy collaborating with teams and turning ideas into reliable, user-friendly products.
+Passionate software engineer who loves building clean, scalable and user-focused applications. I specialize in designing and developing full-stack solutions using modern web technologies, APIs, databases and cloud tools.
 
-## 🧑‍💻 Skills & Technologies
+I enjoy turning ideas into products that solve real-world problems and create impact.
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, Bootstrap and Tailwind CSS" />
-</p>
+<table>
+<tr>
+<td align="center" width="25%"><strong>2+ Years</strong><br/>Experience</td>
+<td align="center" width="25%"><strong>Full Stack</strong><br/>Web Developer</td>
+<td align="center" width="25%"><strong>Mobile Apps</strong><br/>Learning React Native</td>
+<td align="center" width="25%"><strong>Cloud & DevOps</strong><br/>Enthusiast</td>
+</tr>
+</table>
 
-### Backend Development & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,graphql" alt="Node.js, Express, Python and GraphQL" />
-</p>
+</td>
+<td width="32%" align="center" valign="top">
 
-- REST API development and third-party API integrations
+## 👋 Profile
 
-### Databases & Cloud Services
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,redis" alt="MongoDB, MySQL, Firebase and Redis" />
-</p>
+<strong>Haran G R</strong>
 
-### DevOps & Developer Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,figma,vscode" alt="Docker, Kubernetes, Git, GitHub, Postman, Figma and VS Code" />
-</p>
+[@Haran03](https://github.com/Haran03)
 
-### AI-Assisted Coding
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Cursor-222222?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-</p>
+💻 Software Engineer  
+🧩 Full Stack Developer  
+🎓 B.Tech – Information Technology  
+📍 Chennai, India
 
-Using AI coding assistants for code exploration, debugging, problem-solving, refactoring, and improving development workflows.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://haranportfolio.vercel.app)
 
-## 🚀 Areas of Work
+</td>
+</tr>
+</table>
 
-- **E-commerce development:** product discovery, cart and checkout flows, payment integrations, order workflows, and admin dashboards.
-- **Full-stack engineering:** responsive Next.js and React interfaces connected to backend services.
-- **Backend & integrations:** Node.js services, REST and GraphQL APIs, and external platform integrations.
-- **Database optimization:** MongoDB aggregation, indexing, query optimization, and Redis caching.
-- **Deployment & support:** Docker workflows, troubleshooting, and production application support.
+## 🚀 What I'm Working On
 
-## 🌟 Featured Projects
+<table>
+<tr>
+<td width="72" align="center">🛒</td>
+<td>
+<strong>STW E-Commerce Platform</strong><br/>
+A full-stack e-commerce platform built with Next.js, Node.js, MongoDB, Redis, payment integrations and an admin dashboard.<br/>
+<sub>🟢 Actively improving and adding new features</sub>
+</td>
+</tr>
+</table>
 
-### Shop The World
-A full-stack e-commerce platform. Contributing to frontend development, backend integrations, checkout and payment workflows, database performance, caching, and operational features.
+## 🧰 Tech Stack
 
-### Satring — CRM & Inventory
-A business-management application focused on CRM and inventory workflows, with a modern web frontend and backend API.
+<table>
+<tr>
+<td align="center" valign="top" width="20%">
 
-### Developer Portfolio
-A personal portfolio showcasing development experience, skills, and selected work.
+**Frontend**
 
-## 📈 GitHub Overview
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&perline=2" alt="Next.js, React, TypeScript, Tailwind CSS"/>
+
+</td>
+<td align="center" valign="top" width="20%">
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python&perline=2" alt="Node.js, Express, Python"/>
+
+</td>
+<td align="center" valign="top" width="20%">
+
+**APIs**
+
+<img src="https://skillicons.dev/icons?i=graphql&perline=2" alt="GraphQL"/>
+
+<br/>REST APIs
+
+</td>
+<td align="center" valign="top" width="20%">
+
+**Database & Cache**
+
+<img src="https://skillicons.dev/icons?i=mongodb,redis,firebase&perline=2" alt="MongoDB, Redis, Firebase"/>
+
+</td>
+<td align="center" valign="top" width="20%">
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman&perline=2" alt="Docker, Git, GitHub, Postman"/>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+**OS & Other**
+
+<img src="https://skillicons.dev/icons?i=linux,windows,vscode&perline=3" alt="Linux, Windows, VS Code"/>
+
+</td>
+<td align="center" width="50%">
+
+**AI Coding Assistance**
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/Cursor-202020?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
+
+</td>
+</tr>
+</table>
+
+## 🌟 Highlighted Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ STW E-Commerce Platform
+
+Full-stack e-commerce platform with product browsing, cart, checkout, payments, order tracking and admin dashboard.
+
+`Next.js` `Node.js` `MongoDB` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Analytics Dashboard
+
+Real-time analytics dashboard with role-based access, charts, filters and export functionality.
+
+`React` `Node.js` `MongoDB` `Chart.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💼 Developer Portfolio
+
+Personal portfolio website to showcase projects, skills and experience with a modern dark theme.
+
+`Next.js` `Tailwind CSS` `Framer Motion`
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 Mobile App (In Progress)
+
+Learning and building mobile applications with React Native, focusing on performance and native UI.
+
+`React Native`
+
+</td>
+</tr>
+</table>
+
+## 📈 GitHub Stats
 
 <div align="center">
+<table>
+<tr>
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=Haran03&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Haran's GitHub stats"/>
+</td>
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haran03&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+</td>
+</tr>
+</table>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Haran03&show_icons=true&theme=tokyonight&hide_border=true" alt="Haran's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haran03&layout=compact&theme=tokyonight&hide_border=true" alt="Haran's most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Haran03&theme=tokyonight&hide_border=true" alt="Haran's GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Haran03&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
-
-## 📫 Let's Connect
-
-- **Email:** [harangr0313@gmail.com](mailto:harangr0313@gmail.com)
-- **Portfolio:** [haranportfolio.in](https://haranportfolio.in)
-- **GitHub:** [github.com/Haran03](https://github.com/Haran03)
 
 ---
 
 <div align="center">
 
-**Always learning. Always building. Always shipping.**
+## 🤝 Let's Connect
 
-⭐ Thanks for visiting my profile!
+[![GitHub](https://img.shields.io/badge/GitHub-Haran03-181717?style=for-the-badge&logo=github)](https://github.com/Haran03)
+[![Portfolio](https://img.shields.io/badge/Portfolio-haranportfolio.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://haranportfolio.vercel.app)
+
+### ✨ Always learning. Always building. Always shipping. 🚀
 
 </div>
